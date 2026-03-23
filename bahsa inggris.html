@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>For Arwenda Tiara Walangitan ✨</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap');
+
+        * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+        body, html {
+            margin: 0; padding: 0; width: 100%; height: 100%;
+            overflow: hidden; font-family: 'Poppins', sans-serif;
+            background: #fffafa;
+        }
+
+        /* --- Opening Overlay --- */
+        #overlay {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: radial-gradient(circle, #ffffff 0%, #ffe4e8 100%);
+            display: flex; flex-direction: column; justify-content: center;
+            align-items: center; z-index: 999; transition: 1s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        #overlay.fade-out { transform: scale(1.5); opacity: 0; pointer-events: none; }
+
+        .gift-box { font-size: 80px; cursor: pointer; animation: floating 2.5s ease-in-out infinite; }
+        .tap-text { margin-top: 20px; font-size: 0.8rem; color: #ff4081; letter-spacing: 3px; font-weight: 600; text-transform: uppercase; }
+
+        /* --- Main Content --- */
+        .container {
+            width: 100%; height: 100%;
+            display: flex; justify-content: center; align-items: center;
+            background: linear-gradient(135deg, #fce4ec 0%, #ffc1e3 100%);
+            padding: 15px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-radius: 35px;
+            padding: 40px 25px;
+            width: 100%;
+            max-width: 400px;
+            max-height: 85vh;
+            overflow-y: auto;
+            text-align: center;
+            box-shadow: 0 20px 45px rgba(255, 105, 180, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.7);
+            z-index: 10;
+        }
+
+        .card::-webkit-scrollbar { width: 4px; }
+        .card::-webkit-scrollbar-thumb { background: #ffc1e3; border-radius: 10px; }
+
+        .cake-header { font-size: 50px; margin-bottom: 10px; }
+        .sub-title { font-weight: 300; font-size: 1rem; color: #888; margin: 0; letter-spacing: 1px; }
+
+        .name {
+            font-family: 'Great Vibes', cursive;
+            font-size: clamp(2.5rem, 10vw, 3.5rem);
+            color: #c2185b;
+            margin: 5px 0 20px 0;
+            line-height: 1.1;
+            background: linear-gradient(45deg, #d81b60, #ff4081);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .long-msg {
+            font-size: 0.9rem;
+            line-height: 1.8;
+            color: #4a4a4a;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .divider { width: 50px; height: 2px; background: #ff85a2; margin: 20px auto; border-radius: 2px; }
+
+        .wish-section {
+            text-align: left;
+            background: rgba(255, 255, 255, 0.5);
+            padding: 20px;
+            border-radius: 25px;
+            margin-bottom: 25px;
+            border: 1px dashed #ff85a2;
+        }
+
+        .wish-item {
+            font-size: 0.85rem;
+            margin-bottom: 12px;
+            display: flex;
+            color: #555;
+            line-height: 1.5;
+        }
+
+        .wish-item b { color: #d81b60; margin-right: 10px; }
+
+        .quote-box {
+            font-style: italic;
+            color: #880e4f;
+            font-size: 0.85rem;
+            background: #fff0f3;
+            padding: 15px;
+            border-radius: 15px;
+            margin: 25px 0;
+            position: relative;
+        }
+
+        .closing {
+            font-weight: 600;
+            color: #d81b60;
+            font-size: 1rem;
+            letter-spacing: 1px;
+        }
+
+        /* --- Animations --- */
+        @keyframes floating {
+            0%, 100% { transform: translateY(0) rotate(0); }
+            50% { transform: translateY(-15px) rotate(5deg); }
+        }
+
+        .heart {
+            position: absolute; pointer-events: none; z-index: 1;
+            animation: floatUp 4s linear forwards;
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(110vh) scale(0); opacity: 0; }
+            10% { opacity: 1; }
+            100% { transform: translateY(-10vh) scale(1.5) rotate(360deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="overlay" onclick="startSurprise()">
+        <div class="gift-box">🎁</div>
+        <div class="tap-text">A little surprise for you</div>
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <div class="cake-header">✨🎂✨</div>
+            <p class="sub-title">Happy Birthday to the one and only,</p>
+            <h1 class="name">Arwenda Tiara Walangitan</h1>
+            
+            <div class="long-msg">
+                Today is a celebration of the wonderful person you are. As you turn another year older, I hope you take a moment to look back and see how much light you've brought into the lives of everyone around you. Your journey is unique, and your spirit is truly one of a kind.
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="wish-section">
+                <div class="wish-item"><b>01.</b> May your heart be the home for happiness, peace, and endless love today and forever.</div>
+                <div class="wish-item"><b>02.</b> May every dream you've been whispering to the stars finally find its way to you.</div>
+                <div class="wish-item"><b>03.</b> May you find strength in every challenge and reasons to smile in every single day.</div>
+                <div class="wish-item"><b>04.</b> May God's grace always guide your steps and keep you safe in His warm embrace.</div>
+            </div>
+
+            <div class="long-msg">
+                Thank you for being exactly who you are. The world is a much more beautiful place with you in it. I wish you nothing but the best, because that's exactly what you deserve.
+            </div>
+
+            <div class="quote-box">
+                "You are never too old to set another goal or to dream a new dream. May this year be your best chapter yet."
+            </div>
+
+            <div class="closing">
+                ENJOY YOUR SPECIAL DAY!<br>
+                With love and sincerity, ❤️
+            </div>
+        </div>
+    </div>
+
+    <audio id="bgMusic" loop>
+        <source src="musik.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        function startSurprise() {
+            document.getElementById('overlay').classList.add('fade-out');
+            const music = document.getElementById('bgMusic');
+            music.play().catch(() => console.log("Add musik.mp3 to play sound"));
+            
+            // Start heart particles
+            setInterval(createFloatingElement, 200);
+        }
+
+        function createFloatingElement() {
+            const heart = document.createElement('div');
+            heart.className = 'heart';
+            const items = ['❤️', '✨', '💖', '🌸', '💎', '💗'];
+            heart.innerHTML = items[Math.floor(Math.random() * items.length)];
+            
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.fontSize = (Math.random() * 15 + 15) + 'px';
+            heart.style.bottom = "-50px";
+            heart.style.animationDuration = (Math.random() * 2 + 3) + 's';
+            
+            document.body.appendChild(heart);
+            setTimeout(() => { heart.remove(); }, 4500);
+        }
+    </script>
+</body>
+</html>
